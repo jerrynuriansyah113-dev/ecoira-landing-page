@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecoira - Hydration Skincare</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🌊 BACKGROUND UTAMA (SESUAI GAMBAR) */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #6fa0d8 0%,
+        #8fb8e6 25%,
+        #bcd6f2 55%,
+        #e6f1fb 80%,
+        #ffffff 100%
+    );
+    color: #2C3E50;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* ✨ SOFT LIGHT OVERLAY (BIAR PREMIUM) */
+body::before {
+    content: "";
+    position: fixed;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(255,255,255,0.4), transparent 70%);
+    top: -200px;
+    left: -200px;
+    z-index: 0;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(161,227,226,0.3), transparent 70%);
+    bottom: -200px;
+    right: -200px;
+    z-index: 0;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #2C3E50;
+    font-size: 14px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 100px 80px;
+    gap: 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero img {
+    width: 50%;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+/* BUTTON */
+.btn {
+    background: #FF7F50;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 100px 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.feature {
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature img {
+    width: 220px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+}
+
+/* PRODUCTS */
+.products {
+    padding: 100px 80px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.products h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.product {
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(15px);
+    padding: 25px;
+    border-radius: 25px;
+    width: 240px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-10px);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* FOOTER */
+footer {
+    padding: 60px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+input {
+    padding: 12px;
+    width: 260px;
+    border-radius: 30px;
+    border: none;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+    .hero {
+        flex-direction: column;
+        padding: 50px 30px;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Ecoira</div>
+    <nav>
+        <a href="#">HOME</a>
+        <a href="#">PRODUCTS</a>
+        <a href="#">ABOUT</a>
+        <a href="#">BLOG</a>
+        <a href="#">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="img/mask02.jpg">
+    <div class="hero-text">
+        <h1>Refresh & Glow</h1>
+        <p>Hydrate your skin instantly with refreshing mist and lightweight moisturizer for a dewy glow.</p>
+        <button class="btn">Shop Now</button>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <img src="img/cleanser02.jpg">
+        <h3>Cleanse</h3>
+    </div>
+    <div class="feature">
+        <img src="img/toner.jpg">
+        <h3>Hydrate</h3>
+    </div>
+    <div class="feature">
+        <img src="img/serum.jpg">
+        <h3>Glow</h3>
+    </div>
+</section>
+
+<section class="products">
+    <h2>New Arrivals</h2>
+
+    <div class="product-grid">
+        <div class="product">
+            <img src="img/mist.png">
+            <h4>Face Mist</h4>
+            <p>Instant hydration boost</p>
+            <button class="btn">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="img/moisturizer.png">
+            <h4>Jelly Moisturizer</h4>
+            <p>Lightweight glow formula</p>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Privacy Policy | FAQ | Shipping</p>
+    <p>Follow us on social media</p>
+    <input type="email" placeholder="Enter your email">
+</footer>
+
+</body>
+</html>
